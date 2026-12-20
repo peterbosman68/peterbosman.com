@@ -632,9 +632,11 @@ main { flex: 1; }
     letter-spacing: 0.1em;
     color: var(--color-muted);
 }
+.contact-list li > span:not(.contact-icon) { min-width: 0; }
 .contact-list .contact-value {
     font-weight: 600;
     color: var(--color-ink);
+    overflow-wrap: anywhere;
 }
 
 /* ---------- Afspraak ---------- */
