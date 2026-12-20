@@ -357,7 +357,7 @@ main { flex: 1; }
     margin-bottom: 1.2em;
     box-shadow: var(--shadow-sm);
 }
-.about-block h3 {
+.about-block h2, .about-block h3 {
     font-size: 1.45em;
     margin: 0 0 0.7em;
     color: var(--color-primary);
@@ -367,7 +367,7 @@ main { flex: 1; }
     position: relative;
     padding-bottom: 0.3em;
 }
-.about-block h3::after {
+.about-block h2::after, .about-block h3::after {
     content: "";
     position: absolute;
     left: 0;
@@ -419,7 +419,7 @@ main { flex: 1; }
     transform: translateY(-2px);
     box-shadow: var(--shadow-md);
 }
-.value h4 {
+.value h3, .value h4 {
     font-size: 1.05em;
     margin: 0 0 0.45em;
     color: var(--color-ink);
