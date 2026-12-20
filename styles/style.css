@@ -681,7 +681,10 @@ main { flex: 1; }
     font-size: 0.93em;
 }
 .footer-inner a { color: var(--color-accent); }
-.footer-brand { font-weight: 600; color: #fff; }
+.site-footer .brand { gap: 8px; }
+.site-footer .brand-logo { width: 32px; height: 32px; }
+.site-footer .brand-name { font-size: 1em; }
+.site-footer .brand-tagline { font-size: 10px; margin-top: 2px; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 820px) {
